@@ -87,6 +87,9 @@ def mask(order):
 def home():
     return {"message": "Fake Orders API is running", "orders_per_minute": "1 to 3"}
 
+@app.get("/gopal")
+def home():
+    return {"message": "Hi this is Gopal From TP"}
 
 @app.get("/orders")
 def get_orders(
